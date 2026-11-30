@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-11-30T12:37:18+09:00",
-  "last_success_at": "2026-11-30T12:37:18+09:00",
+  "generated_at": "2026-11-30T23:14:00+09:00",
+  "last_success_at": "2026-11-30T23:14:00+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-11-30",
+      "category": "お知らせ",
+      "title": "12月8日のお昼、公共施設の予約ができません",
+      "official_title": "公共施設予約システムのメンテナンスを行います。（12月8日12時～16時予定）",
+      "summary": "システムの点検作業のため、令和8年12月8日（火）の12時〜16時頃まで、公共施設予約システムの全機能が使えなくなります。作業の進捗により終了時間が前後する場合がありますので、ご不便をおかけしますがご理解をお願いいたします。",
+      "url": "https://www.city.imabari.ehime.jp/sports/yoyaku/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-11-26",
       "category": "入札・プロポーザル",
