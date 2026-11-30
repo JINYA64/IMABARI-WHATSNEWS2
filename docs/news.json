@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-11-30T23:14:00+09:00",
-  "last_success_at": "2026-11-30T23:14:00+09:00",
+  "generated_at": "2026-12-01T07:51:30+09:00",
+  "last_success_at": "2026-12-01T07:51:30+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-01",
+      "category": "交通・航路",
+      "title": "年末年始は大谷墓地周辺で交通規制を実施します",
+      "official_title": "大谷墓地・大谷墓園墓地の交通規制について（12月26日〜1月3日）",
+      "summary": "12月26日から1月3日まで、大谷墓地・大谷墓園の周辺道路で朝6時から夕方18時まで一般車両の一方通行を実施します。混雑が予想されますので、お墓参りの際は駐車場をご利用ください。",
+      "url": "https://www.city.imabari.ehime.jp/kankyou/info/kotukisei/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-11-30",
       "category": "お知らせ",
@@ -92,15 +101,6 @@
       "official_title": "消費者トラブルに関する最新の情報を更新しました。",
       "summary": "今治市では、消費者トラブルの最新情報を更新し、被害を防ぐための啓発を行っています。詐欺や悪質商法でお困りの際は、消費生活相談員がアドバイスや事業者との間に入った解決サポートを行います。",
       "url": "https://www.city.imabari.ehime.jp/siminsankaku/shohiseikatu/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-11-24",
-      "category": "お知らせ",
-      "title": "市有地を先着順で売ります！申込みは令和8年6月から",
-      "official_title": "市有財産の先着順による売払いについてを更新しました。",
-      "summary": "入札で売れ残った市有地を、予定価格で先着順にて販売します。期間は令和8年6月23日午前9時から令和9年2月26日午後5時15分までです。書類に不備のない状態で先着順を判断し、同日時の場合は抽選となります。",
-      "url": "https://www.city.imabari.ehime.jp/soumuk/bukken/uriharai/",
       "ai_rewritten": true
     }
   ]
