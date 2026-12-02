@@ -1,9 +1,36 @@
 {
-  "generated_at": "2026-12-02T06:49:43+09:00",
-  "last_success_at": "2026-12-02T06:49:43+09:00",
+  "generated_at": "2026-12-02T16:11:07+09:00",
+  "last_success_at": "2026-12-02T16:11:07+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-02",
+      "category": "お知らせ",
+      "title": "令和8年度　今治市職員採用試験D日程第２次試験合格発表について（今治市採用情報サイト）",
+      "official_title": "令和8年度　今治市職員採用試験D日程第２次試験合格発表について（今治市採用情報サイト）",
+      "summary": "（外部サイトの情報です）詳細はリンク先をご確認ください。",
+      "url": "https://public-connect.jp/employer/102412/news/list",
+      "ai_rewritten": false
+    },
+    {
+      "date": "2026-12-02",
+      "category": "募集・イベント",
+      "title": "「はじめての終活講座」受付終了のお知らせ",
+      "official_title": "「はじめての終活講座」は定員に達したため、受付を終了しました。",
+      "summary": "「はじめての終活講座」は定員に達したため、申し込みの受付を終了いたしました。たくさんのご応募ありがとうございました。",
+      "url": "https://www.city.imabari.ehime.jp/fukusis/shukatsu/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-02",
+      "category": "お知らせ",
+      "title": "12月7日午前9時〜午後1時 市立図書館のHPが使えません",
+      "official_title": "今治市立図書館ホームページ停止のお知らせ（12月7日 9時～13時予定）",
+      "summary": "システム点検のため、12月7日（土）の午前9時から午後1時まで、今治市立図書館のホームページが利用できなくなります。開館時間や本についてのお問い合わせは、直接お近くの図書館へお願いします。",
+      "url": "https://www.city.imabari.ehime.jp/sgakusyuu/tosho/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-01",
       "category": "お知らせ",
