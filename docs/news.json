@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T16:11:07+09:00",
-  "last_success_at": "2026-12-02T16:11:07+09:00",
+  "generated_at": "2026-12-02T21:36:43+09:00",
+  "last_success_at": "2026-12-02T21:36:43+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -20,6 +20,15 @@
       "official_title": "「はじめての終活講座」は定員に達したため、受付を終了しました。",
       "summary": "「はじめての終活講座」は定員に達したため、申し込みの受付を終了いたしました。たくさんのご応募ありがとうございました。",
       "url": "https://www.city.imabari.ehime.jp/fukusis/shukatsu/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-02",
+      "category": "お知らせ",
+      "title": "公民館を自習室として使えます（中学生以上）",
+      "official_title": "公民館で勉強や読書をしませんか？",
+      "summary": "年間を通じて、公民館の空き部屋を中学生以上の自習室として開放しています。勉強や読書に、ぜひ気軽にご利用ください。",
+      "url": "https://www.city.imabari.ehime.jp/sgakusyuu/kominkan/studyroom/",
       "ai_rewritten": true
     },
     {
