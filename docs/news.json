@@ -1,9 +1,27 @@
 {
-  "generated_at": "2026-12-07T07:01:06+09:00",
-  "last_success_at": "2026-12-07T07:01:06+09:00",
+  "generated_at": "2026-12-07T12:43:13+09:00",
+  "last_success_at": "2026-12-07T12:43:13+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-07",
+      "category": "お知らせ",
+      "title": "【はーばりー】公共施設予約システムが一時停止します",
+      "official_title": "【みなと交流センター　はーばりー】【再メンテナンス】PHP脆弱性対応に係る公共施設予約システムの一時停止について",
+      "summary": "安全対策のメンテナンス作業に伴い、システム全体が一時的に使用できなくなります。この間は新規の予約申込や空き状況の確認ができませんのでご注意ください。",
+      "url": "https://www.city.imabari.ehime.jp/kouwan/info/019/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-07",
+      "category": "お知らせ",
+      "title": "小中学校のインフルエンザによる学級閉鎖の状況",
+      "official_title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
+      "summary": "市内小中学校でのインフルエンザによる学級閉鎖などの発生状況をお知らせします。お子さまの通う学校の状況をご確認いただけます。",
+      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-04",
       "category": "募集・イベント",
