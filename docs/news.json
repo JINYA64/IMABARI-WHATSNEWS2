@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T23:00:17+09:00",
-  "last_success_at": "2026-12-07T23:00:17+09:00",
+  "generated_at": "2026-12-08T08:11:21+09:00",
+  "last_success_at": "2026-12-08T08:11:21+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -74,78 +74,6 @@
       "official_title": "公民館で勉強や読書をしませんか？",
       "summary": "年間を通じて、公民館の空き部屋を中学生以上の自習室として開放しています。勉強や読書に、ぜひ気軽にご利用ください。",
       "url": "https://www.city.imabari.ehime.jp/sgakusyuu/kominkan/studyroom/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-02",
-      "category": "お知らせ",
-      "title": "12月7日午前9時〜午後1時 市立図書館のHPが使えません",
-      "official_title": "今治市立図書館ホームページ停止のお知らせ（12月7日 9時～13時予定）",
-      "summary": "システム点検のため、12月7日（土）の午前9時から午後1時まで、今治市立図書館のホームページが利用できなくなります。開館時間や本についてのお問い合わせは、直接お近くの図書館へお願いします。",
-      "url": "https://www.city.imabari.ehime.jp/sgakusyuu/tosho/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-01",
-      "category": "お知らせ",
-      "title": "下水道の民間委託に向けた事業者アンケート調査",
-      "official_title": "Ｗ－ＰＰＰマーケットサウンディングについて",
-      "summary": "今治市は、下水道の維持管理や更新を民間へ一括委託する手法の導入に向けて、事業者の意見を聴く市場調査を実施します。民間企業の皆様の参加や実現性に関するご意見をお待ちしております。",
-      "url": "https://www.city.imabari.ehime.jp/gesuig/W-PPP/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-01",
-      "category": "入札・プロポーザル",
-      "title": "使っていない市有地を売ります！入札参加者を募集",
-      "official_title": "令和8年度第4回 市有財産の公売（条件付一般競争入札）のお知らせ",
-      "summary": "地域の活性化に役立てるための市有地を、条件付き一般競争入札で売り出します。申込期間は令和8年12月1日から12月25日までで、入札会は令和9年1月14日に今治市役所で行います。",
-      "url": "https://www.city.imabari.ehime.jp/soumuk/bukken/koubai/R8-04/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-01",
-      "category": "お知らせ",
-      "title": "今治市が売りに出している土地や建物の情報を更新しました",
-      "official_title": "売却可能財産情報を更新しました。",
-      "summary": "今治市が所有している売却可能な物件の最新リストを公開しました。詳細な場所や条件はPDFファイルから確認できます。",
-      "url": "https://www.city.imabari.ehime.jp/soumuk/baikyaku/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-01",
-      "category": "お知らせ",
-      "title": "12月の学校給食献立表を公開しました",
-      "official_title": "12月の学校給食献立表",
-      "summary": "12月の学校給食の献立表を公開しました。今晩の夕食のおかず選びにもぜひご活用ください。対象は日吉中、近見中、立花中、北郷中の給食センター利用校です。",
-      "url": "https://www.city.imabari.ehime.jp/kyushoku/kondate/202612/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-01",
-      "category": "募集・イベント",
-      "title": "村上海賊の魅力を体験しよう！12月6日開催",
-      "official_title": "「村上海賊の楽しみ方」を開催します！（12月6日開催）",
-      "summary": "12月6日に日本遺産「村上海賊」を楽しめるイベントを開催します。和太鼓の演奏や甲冑の着付け体験、ワークショップなど、子どもから大人まで楽しめる催しがいっぱいですので、ぜひお越しください。",
-      "url": "https://www.city.imabari.ehime.jp/event/?a=706",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-01",
-      "category": "交通・航路",
-      "title": "年末年始は大谷墓地周辺で交通規制を実施します",
-      "official_title": "大谷墓地・大谷墓園墓地の交通規制について（12月26日〜1月3日）",
-      "summary": "12月26日から1月3日まで、大谷墓地・大谷墓園の周辺道路で朝6時から夕方18時まで一般車両の一方通行を実施します。混雑が予想されますので、お墓参りの際は駐車場をご利用ください。",
-      "url": "https://www.city.imabari.ehime.jp/kankyou/info/kotukisei/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-01",
-      "category": "募集・イベント",
-      "title": "大三島で野菜作りを満喫！滞在型農園の利用者募集",
-      "official_title": "ラントゥレーベン大三島（今治市滞在型農園施設）の令和9年度利用者募集について",
-      "summary": "瀬戸内の自然豊かな大三島で、野菜作りや田舎暮らしを楽しめる滞在型農園の利用者（令和9年度分）を募集します。最長5年間借りることができ、都市からの移住や週末農ライフにぴったりです。",
-      "url": "https://www.city.imabari.ehime.jp/nourin/rant/",
       "ai_rewritten": true
     }
   ]
