@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T16:49:10+09:00",
-  "last_success_at": "2026-12-08T16:49:10+09:00",
+  "generated_at": "2026-12-08T23:47:41+09:00",
+  "last_success_at": "2026-12-08T23:47:41+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -20,6 +20,15 @@
       "official_title": "公共施設予約システムの不具合について",
       "summary": "現在、公共施設予約システムでGmailにメールが届かない不具合が発生しています。また、抽選結果のメールが複数回届く現象も起きていますのでご注意ください。",
       "url": "https://www.city.imabari.ehime.jp/sports/yoyaku/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-08",
+      "category": "お知らせ",
+      "title": "令和9年度の宅地開発の申請締切日のお知らせ",
+      "official_title": "令和9年度　開発行為許可申請書の提出締切日について",
+      "summary": "今治市で宅地などの開発行為を行う際にあらかじめ必要な市長の許可について、令和9年度の申請受付の締切日をお知らせします。無秩序な市街化を防ぎ安全なまちづくりを行うための大切な手続きですので、計画中の方はお早めにご確認ください。",
+      "url": "https://www.city.imabari.ehime.jp/kenchiku/kyoka/#totiriyouchousa",
       "ai_rewritten": true
     },
     {
