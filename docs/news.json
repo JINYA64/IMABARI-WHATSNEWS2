@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-08T12:43:50+09:00",
-  "last_success_at": "2026-12-08T12:43:50+09:00",
+  "generated_at": "2026-12-08T16:49:10+09:00",
+  "last_success_at": "2026-12-08T16:49:10+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-08",
+      "category": "お知らせ",
+      "title": "健康アプリ「kencom」不正アクセスと停止のお知らせ",
+      "official_title": "ヘルスケアエンターテインメントアプリ「kencom」への不正アクセスとサービスの一時停止について",
+      "summary": "健康づくりアプリ「kencom」が不正アクセスを受け、現在サービスを一時停止しています。委託事業者が原因の調査と安全対策を進めており、分かり次第お知らせします。",
+      "url": "https://www.city.imabari.ehime.jp/kenkou/info/009/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-08",
       "category": "お知らせ",
