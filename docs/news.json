@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T23:47:41+09:00",
-  "last_success_at": "2026-12-08T23:47:41+09:00",
+  "generated_at": "2026-12-09T06:31:27+09:00",
+  "last_success_at": "2026-12-09T06:31:27+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -29,15 +29,6 @@
       "official_title": "令和9年度　開発行為許可申請書の提出締切日について",
       "summary": "今治市で宅地などの開発行為を行う際にあらかじめ必要な市長の許可について、令和9年度の申請受付の締切日をお知らせします。無秩序な市街化を防ぎ安全なまちづくりを行うための大切な手続きですので、計画中の方はお早めにご確認ください。",
       "url": "https://www.city.imabari.ehime.jp/kenchiku/kyoka/#totiriyouchousa",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-07",
-      "category": "お知らせ",
-      "title": "【はーばりー】公共施設予約システムが一時停止します",
-      "official_title": "【みなと交流センター　はーばりー】【再メンテナンス】PHP脆弱性対応に係る公共施設予約システムの一時停止について",
-      "summary": "安全対策のメンテナンス作業に伴い、システム全体が一時的に使用できなくなります。この間は新規の予約申込や空き状況の確認ができませんのでご注意ください。",
-      "url": "https://www.city.imabari.ehime.jp/kouwan/info/019/",
       "ai_rewritten": true
     },
     {
@@ -75,33 +66,6 @@
       "summary": "（PDF資料）詳細は今治市サイトのPDFをご確認ください。",
       "url": "https://www.city.imabari.ehime.jp/jinji/boshu_kaikeinendo/R08-13.pdf",
       "ai_rewritten": false
-    },
-    {
-      "date": "2026-12-02",
-      "category": "お知らせ",
-      "title": "令和8年度　今治市職員採用試験D日程第２次試験合格発表について（今治市採用情報サイト）",
-      "official_title": "令和8年度　今治市職員採用試験D日程第２次試験合格発表について（今治市採用情報サイト）",
-      "summary": "（外部サイトの情報です）詳細はリンク先をご確認ください。",
-      "url": "https://public-connect.jp/employer/102412/news/list",
-      "ai_rewritten": false
-    },
-    {
-      "date": "2026-12-02",
-      "category": "募集・イベント",
-      "title": "「はじめての終活講座」受付終了のお知らせ",
-      "official_title": "「はじめての終活講座」は定員に達したため、受付を終了しました。",
-      "summary": "「はじめての終活講座」は定員に達したため、申し込みの受付を終了いたしました。たくさんのご応募ありがとうございました。",
-      "url": "https://www.city.imabari.ehime.jp/fukusis/shukatsu/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-02",
-      "category": "お知らせ",
-      "title": "公民館を自習室として使えます（中学生以上）",
-      "official_title": "公民館で勉強や読書をしませんか？",
-      "summary": "年間を通じて、公民館の空き部屋を中学生以上の自習室として開放しています。勉強や読書に、ぜひ気軽にご利用ください。",
-      "url": "https://www.city.imabari.ehime.jp/sgakusyuu/kominkan/studyroom/",
-      "ai_rewritten": true
     }
   ]
 }
