@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-08T08:11:21+09:00",
-  "last_success_at": "2026-12-08T08:11:21+09:00",
+  "generated_at": "2026-12-08T12:43:50+09:00",
+  "last_success_at": "2026-12-08T12:43:50+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-08",
+      "category": "お知らせ",
+      "title": "公共施設予約システム：メールが届かない不具合",
+      "official_title": "公共施設予約システムの不具合について",
+      "summary": "現在、公共施設予約システムでGmailにメールが届かない不具合が発生しています。また、抽選結果のメールが複数回届く現象も起きていますのでご注意ください。",
+      "url": "https://www.city.imabari.ehime.jp/sports/yoyaku/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-07",
       "category": "お知らせ",
