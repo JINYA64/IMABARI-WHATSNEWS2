@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-09T06:31:27+09:00",
-  "last_success_at": "2026-12-09T06:31:27+09:00",
+  "generated_at": "2026-12-09T09:55:08+09:00",
+  "last_success_at": "2026-12-09T09:55:08+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-09",
+      "category": "お知らせ",
+      "title": "12月の教育委員会を傍聴してみませんか",
+      "official_title": "12月の定例教育委員会について",
+      "summary": "教育委員会の会議を傍聴できます。会議の内容によっては非公開になる場合もありますので、詳しくは教育大綱推進課にお問い合わせください。",
+      "url": "https://www.city.imabari.ehime.jp/kyouikut/osirase.html#teireikai",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-08",
       "category": "お知らせ",
