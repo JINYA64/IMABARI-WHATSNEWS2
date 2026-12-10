@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-10T02:11:56+09:00",
-  "last_success_at": "2026-12-10T02:11:56+09:00",
+  "generated_at": "2026-12-10T09:19:17+09:00",
+  "last_success_at": "2026-12-10T09:19:17+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-10",
+      "category": "お知らせ",
+      "title": "【令和9年度】お店や工場をお持ちの方へ：償却資産の申告はお早めに",
+      "official_title": "償却資産の税金について（令和9年度申告版）",
+      "summary": "令和9年度の償却資産の申告案内を掲載しました。例年1月末に混雑するため、今回は1月20日（水）までの早めの提出にご協力をお願いします。",
+      "url": "https://www.city.imabari.ehime.jp/sisanzei/shoukyaku/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-09",
       "category": "お知らせ",
