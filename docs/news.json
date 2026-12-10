@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:38:20+09:00",
-  "last_success_at": "2026-12-10T19:38:20+09:00",
+  "generated_at": "2026-12-11T03:45:10+09:00",
+  "last_success_at": "2026-12-11T03:45:10+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -56,15 +56,6 @@
       "official_title": "消費者トラブルに関する最新の情報を更新しました。",
       "summary": "今治市では、消費者トラブルを防ぐための最新情報を公開しています。詐欺や悪質商法でお困りの際は、専門の相談員がアドバイスや事業者との間に入った解決サポートを行いますので、お気軽にご相談ください。",
       "url": "https://www.city.imabari.ehime.jp/siminsankaku/shohiseikatu/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-04",
-      "category": "募集・イベント",
-      "title": "市営住宅の空き住戸を活用する事業者を募集します",
-      "official_title": "市営住宅空き住戸の活用希望者の募集（地域対応活用）について",
-      "summary": "地域の課題解決や住宅確保に悩む市内事業者・団体に向けて、市営住宅の空き住戸を活用したい希望者を募集しています。",
-      "url": "https://www.city.imabari.ehime.jp/jutaku/info/chiikitaiou/",
       "ai_rewritten": true
     }
   ]
