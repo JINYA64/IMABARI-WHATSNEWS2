@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:11:37+09:00",
-  "last_success_at": "2026-12-10T14:11:37+09:00",
+  "generated_at": "2026-12-10T19:38:20+09:00",
+  "last_success_at": "2026-12-10T19:38:20+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -56,15 +56,6 @@
       "official_title": "消費者トラブルに関する最新の情報を更新しました。",
       "summary": "今治市では、消費者トラブルを防ぐための最新情報を公開しています。詐欺や悪質商法でお困りの際は、専門の相談員がアドバイスや事業者との間に入った解決サポートを行いますので、お気軽にご相談ください。",
       "url": "https://www.city.imabari.ehime.jp/siminsankaku/shohiseikatu/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-07",
-      "category": "お知らせ",
-      "title": "小中学校のインフルエンザによる学級閉鎖の状況",
-      "official_title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
-      "summary": "市内小中学校でのインフルエンザによる学級閉鎖などの発生状況をお知らせします。お子さまの通う学校の状況をご確認いただけます。",
-      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/",
       "ai_rewritten": true
     },
     {
