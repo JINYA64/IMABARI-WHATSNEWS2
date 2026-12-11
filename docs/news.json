@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-11T11:49:56+09:00",
-  "last_success_at": "2026-12-11T11:49:56+09:00",
+  "generated_at": "2026-12-11T16:14:51+09:00",
+  "last_success_at": "2026-12-11T16:14:51+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-11",
+      "category": "お知らせ",
+      "title": "集団健診の追加実施が決まりました",
+      "official_title": "集団健診の追加健診を実施します。",
+      "summary": "自分の体の状態を知り病気を早期に見つけるため、追加の集団健診を行います。詳しい日程や内容は、ホームページの健診カレンダー（PDF 926KB）でご確認ください。",
+      "url": "https://www.city.imabari.ehime.jp/kenkou/tokuteikensin/#ukekata",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-10",
       "category": "お知らせ",
