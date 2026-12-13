@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:43:55+09:00",
-  "last_success_at": "2026-12-13T18:43:55+09:00",
+  "generated_at": "2026-12-14T03:14:55+09:00",
+  "last_success_at": "2026-12-14T03:14:55+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -56,15 +56,6 @@
       "official_title": "令和9年度　開発行為許可申請書の提出締切日について",
       "summary": "今治市で宅地などの開発行為を行う際にあらかじめ必要な市長の許可について、令和9年度の申請受付の締切日をお知らせします。無秩序な市街化を防ぎ安全なまちづくりを行うための大切な手続きですので、計画中の方はお早めにご確認ください。",
       "url": "https://www.city.imabari.ehime.jp/kenchiku/kyoka/#totiriyouchousa",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-07",
-      "category": "お知らせ",
-      "title": "悪質商法や詐欺に気をつけて！最新の消費者トラブル情報",
-      "official_title": "消費者トラブルに関する最新の情報を更新しました。",
-      "summary": "今治市では、消費者トラブルを防ぐための最新情報を公開しています。詐欺や悪質商法でお困りの際は、専門の相談員がアドバイスや事業者との間に入った解決サポートを行いますので、お気軽にご相談ください。",
-      "url": "https://www.city.imabari.ehime.jp/siminsankaku/shohiseikatu/",
       "ai_rewritten": true
     }
   ]
