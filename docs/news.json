@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-14T03:14:55+09:00",
-  "last_success_at": "2026-12-14T03:14:55+09:00",
+  "generated_at": "2026-12-14T10:16:58+09:00",
+  "last_success_at": "2026-12-14T10:16:58+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-14",
+      "category": "お知らせ",
+      "title": "【令和9年4月採用】今治市の任期付職員を募集します",
+      "official_title": "今治市任期付職員採用試験（令和9年4月採用）について",
+      "summary": "今治市採用専用サイトに受験案内や先輩職員のインタビューを掲載しています。詳しい募集内容や申し込みについては、外部サイトをご確認ください。",
+      "url": "https://www.city.imabari.ehime.jp/jinji/#ninki",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-11",
       "category": "お知らせ",
