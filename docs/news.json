@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:16:50+09:00",
-  "last_success_at": "2026-12-14T14:16:50+09:00",
+  "generated_at": "2026-12-14T19:06:31+09:00",
+  "last_success_at": "2026-12-14T19:06:31+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -20,6 +20,15 @@
       "official_title": "防健ウォークを開催します。（2026年1月30日開催）",
       "summary": "2026年1月30日に、今治港からアシックス里山スタジアムまでの約7.5kmを歩く防災イベントを開催します。愛媛県内にお住まいの方ならどなたでも参加でき、先着50名様まで受付いたしますので、ぜひご参加ください。",
       "url": "https://www.city.imabari.ehime.jp/event/?a=708",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-14",
+      "category": "お知らせ",
+      "title": "市内の小中学校の学級閉鎖情報",
+      "official_title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
+      "summary": "市内の小中学校でインフルエンザにより学級閉鎖や学年閉鎖となった学校の最新情報をお知らせします。お子さんの通う学校の状況や流行の目安としてご確認ください。",
+      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/",
       "ai_rewritten": true
     },
     {
