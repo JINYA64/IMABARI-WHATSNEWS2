@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T20:37:11+09:00",
-  "last_success_at": "2026-12-15T20:37:11+09:00",
+  "generated_at": "2026-12-16T01:08:30+09:00",
+  "last_success_at": "2026-12-16T01:08:30+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -47,15 +47,6 @@
       "official_title": "償却資産の税金について（令和9年度申告版）",
       "summary": "令和9年度の償却資産の申告案内を掲載しました。例年1月末に混雑するため、今回は1月20日（水）までの早めの提出にご協力をお願いします。",
       "url": "https://www.city.imabari.ehime.jp/sisanzei/shoukyaku/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-09",
-      "category": "お知らせ",
-      "title": "12月の教育委員会を傍聴してみませんか",
-      "official_title": "12月の定例教育委員会について",
-      "summary": "教育委員会の会議を傍聴できます。会議の内容によっては非公開になる場合もありますので、詳しくは教育大綱推進課にお問い合わせください。",
-      "url": "https://www.city.imabari.ehime.jp/kyouikut/osirase.html#teireikai",
       "ai_rewritten": true
     }
   ]
