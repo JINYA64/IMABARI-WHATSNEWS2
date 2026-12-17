@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T19:20:10+09:00",
-  "last_success_at": "2026-12-17T19:20:10+09:00",
+  "generated_at": "2026-12-18T00:59:02+09:00",
+  "last_success_at": "2026-12-18T00:59:02+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -47,15 +47,6 @@
       "official_title": "防健ウォークを開催します。（2026年1月30日開催）",
       "summary": "2026年1月30日に、今治港からアシックス里山スタジアムまでの約7.5kmを歩く防災イベントを開催します。愛媛県内にお住まいの方ならどなたでも参加でき、先着50名様まで受付いたしますので、ぜひご参加ください。",
       "url": "https://www.city.imabari.ehime.jp/event/?a=708",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-11",
-      "category": "お知らせ",
-      "title": "集団健診の追加実施が決まりました",
-      "official_title": "集団健診の追加健診を実施します。",
-      "summary": "自分の体の状態を知り病気を早期に見つけるため、追加の集団健診を行います。詳しい日程や内容は、ホームページの健診カレンダー（PDF 926KB）でご確認ください。",
-      "url": "https://www.city.imabari.ehime.jp/kenkou/tokuteikensin/#ukekata",
       "ai_rewritten": true
     }
   ]
