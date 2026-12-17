@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-17T11:40:00+09:00",
-  "last_success_at": "2026-12-17T11:40:00+09:00",
+  "generated_at": "2026-12-17T19:20:10+09:00",
+  "last_success_at": "2026-12-17T19:20:10+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-17",
+      "category": "お知らせ",
+      "title": "市内の小中学校の学級閉鎖情報",
+      "official_title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
+      "summary": "市内の小中学校でインフルエンザにより学級閉鎖や学年閉鎖となった学校の最新情報をお知らせします。お子さんの通う学校の状況や流行の目安としてご確認ください。",
+      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-16",
       "category": "お知らせ",
@@ -20,15 +29,6 @@
       "official_title": "松への薬剤樹幹注入の実施について（志島ヶ原・唐子浜・大崎海岸）",
       "summary": "「日本の渚百選」の松林を松枯れから守るため、志島ケ原・唐子浜・大崎海岸で薬剤の幹への注入作業を行います。安全性に配慮した薬剤ですが、作業中のボトルには触らないようご注意ください。",
       "url": "https://www.city.imabari.ehime.jp/kankou/info/matsu/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-15",
-      "category": "お知らせ",
-      "title": "市内の小中学校の学級閉鎖情報",
-      "official_title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
-      "summary": "市内の小中学校でインフルエンザにより学級閉鎖や学年閉鎖となった学校の最新情報をお知らせします。お子さんの通う学校の状況や流行の目安としてご確認ください。",
-      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/",
       "ai_rewritten": true
     },
     {
