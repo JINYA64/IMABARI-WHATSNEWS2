@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-19T04:11:49+09:00",
-  "last_success_at": "2026-12-19T04:11:49+09:00",
+  "generated_at": "2026-12-19T10:29:44+09:00",
+  "last_success_at": "2026-12-19T10:29:44+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-19",
+      "category": "お知らせ",
+      "title": "今が旬！里芋を使った簡単レシピを公開しました",
+      "official_title": "「食育の日」簡単レシピ12月「さといものクリーミーサラダ」を掲載しました。",
+      "summary": "今が旬で栄養満点、お手頃価格の里芋を使った「クリーミーサラダ」のレシピを掲載しました。毎日の献立やおうちであと一品ほしいときに、ぜひご活用ください！",
+      "url": "https://www.city.imabari.ehime.jp/kenkou/shokuiku_recipe/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-17",
       "category": "お知らせ",
