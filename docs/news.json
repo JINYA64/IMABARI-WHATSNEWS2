@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T18:40:03+09:00",
-  "last_success_at": "2026-12-20T18:40:03+09:00",
+  "generated_at": "2026-12-21T00:24:18+09:00",
+  "last_success_at": "2026-12-21T00:24:18+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -38,24 +38,6 @@
       "official_title": "松への薬剤樹幹注入の実施について（志島ヶ原・唐子浜・大崎海岸）",
       "summary": "「日本の渚百選」の松林を松枯れから守るため、志島ケ原・唐子浜・大崎海岸で薬剤の幹への注入作業を行います。安全性に配慮した薬剤ですが、作業中のボトルには触らないようご注意ください。",
       "url": "https://www.city.imabari.ehime.jp/kankou/info/matsu/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-14",
-      "category": "お知らせ",
-      "title": "【令和9年4月採用】今治市の任期付職員を募集します",
-      "official_title": "今治市任期付職員採用試験（令和9年4月採用）について",
-      "summary": "今治市採用専用サイトに受験案内や先輩職員のインタビューを掲載しています。詳しい募集内容や申し込みについては、外部サイトをご確認ください。",
-      "url": "https://www.city.imabari.ehime.jp/jinji/#ninki",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-14",
-      "category": "募集・イベント",
-      "title": "歩いて防災を学ぶ！防健ウォーク参加者募集",
-      "official_title": "防健ウォークを開催します。（2026年1月30日開催）",
-      "summary": "2026年1月30日に、今治港からアシックス里山スタジアムまでの約7.5kmを歩く防災イベントを開催します。愛媛県内にお住まいの方ならどなたでも参加でき、先着50名様まで受付いたしますので、ぜひご参加ください。",
-      "url": "https://www.city.imabari.ehime.jp/event/?a=708",
       "ai_rewritten": true
     }
   ]
