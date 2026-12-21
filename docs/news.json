@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T03:44:37+09:00",
-  "last_success_at": "2026-12-21T03:44:37+09:00",
+  "generated_at": "2026-12-21T10:28:28+09:00",
+  "last_success_at": "2026-12-21T10:28:28+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -11,6 +11,15 @@
       "official_title": "「食育の日」簡単レシピ12月「さといものクリーミーサラダ」を掲載しました。",
       "summary": "今が旬で栄養満点、お手頃価格の里芋を使った「クリーミーサラダ」のレシピを掲載しました。毎日の献立やおうちであと一品ほしいときに、ぜひご活用ください！",
       "url": "https://www.city.imabari.ehime.jp/kenkou/shokuiku_recipe/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-18",
+      "category": "お知らせ",
+      "title": "木が枯れる「ナラ枯れ」にご注意を！倒木に気をつけて",
+      "official_title": "倒木・落枝にご注意ください。（ナラ枯れについて）",
+      "summary": "虫が原因で木が枯れてしまう「ナラ枯れ」の被害が増えています。7月から9月頃にかけて葉が赤褐色に変色したり、幹に小さな穴が見られる木は倒れる危険があるため、近づかないようご注意ください。",
+      "url": "https://www.city.imabari.ehime.jp/nourin/info/016/",
       "ai_rewritten": true
     },
     {
