@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-21T10:28:28+09:00",
-  "last_success_at": "2026-12-21T10:28:28+09:00",
+  "generated_at": "2026-12-21T20:02:34+09:00",
+  "last_success_at": "2026-12-21T20:02:34+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-21",
+      "category": "お知らせ",
+      "title": "市内の小中学校の学級閉鎖情報",
+      "official_title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
+      "summary": "市内の小中学校でインフルエンザにより学級閉鎖や学年閉鎖となった学校の最新情報をお知らせします。お子さんの通う学校の状況や流行の目安としてご確認ください。",
+      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-19",
       "category": "お知らせ",
@@ -15,20 +24,20 @@
     },
     {
       "date": "2026-12-18",
+      "category": "募集・イベント",
+      "title": "恋する今治de愛イベント2027in今治国際ホテルの参加者を募集します。（1月31日開催）",
+      "official_title": "恋する今治de愛イベント2027in今治国際ホテルの参加者を募集します。（1月31日開催）",
+      "summary": "（外部サイトの情報です）詳細はリンク先をご確認ください。",
+      "url": "https://imakoso-imabari.jp/event/konkatsur90131/",
+      "ai_rewritten": false
+    },
+    {
+      "date": "2026-12-18",
       "category": "お知らせ",
       "title": "木が枯れる「ナラ枯れ」にご注意を！倒木に気をつけて",
       "official_title": "倒木・落枝にご注意ください。（ナラ枯れについて）",
       "summary": "虫が原因で木が枯れてしまう「ナラ枯れ」の被害が増えています。7月から9月頃にかけて葉が赤褐色に変色したり、幹に小さな穴が見られる木は倒れる危険があるため、近づかないようご注意ください。",
       "url": "https://www.city.imabari.ehime.jp/nourin/info/016/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-17",
-      "category": "お知らせ",
-      "title": "市内の小中学校の学級閉鎖情報",
-      "official_title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
-      "summary": "市内の小中学校でインフルエンザにより学級閉鎖や学年閉鎖となった学校の最新情報をお知らせします。お子さんの通う学校の状況や流行の目安としてご確認ください。",
-      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/",
       "ai_rewritten": true
     },
     {
