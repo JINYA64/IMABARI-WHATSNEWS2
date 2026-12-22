@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:39:40+09:00",
-  "last_success_at": "2026-12-22T19:39:40+09:00",
+  "generated_at": "2026-12-23T02:07:09+09:00",
+  "last_success_at": "2026-12-23T02:07:09+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -74,24 +74,6 @@
       "official_title": "倒木・落枝にご注意ください。（ナラ枯れについて）",
       "summary": "虫が原因で木が枯れてしまう「ナラ枯れ」の被害が増えています。7月から9月頃にかけて葉が赤褐色に変色したり、幹に小さな穴が見られる木は倒れる危険があるため、近づかないようご注意ください。",
       "url": "https://www.city.imabari.ehime.jp/nourin/info/016/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-16",
-      "category": "お知らせ",
-      "title": "今治道路の「今治朝倉IC～今治湯ノ浦IC」が令和9年3月7日に開通します",
-      "official_title": "今治・小松自動車道　今治道路「今治朝倉IC～今治湯ノ浦IC」間の開通日が決定しました。（令和9年3月7日開通）",
-      "summary": "今治・小松自動車道の「今治朝倉IC～今治湯ノ浦IC」間が、令和9年3月7日（日曜日）に開通することが決まりました。開通時刻については、決まり次第改めてお知らせします。",
-      "url": "https://www.city.imabari.ehime.jp/douro/komatsu/20270307.html",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-16",
-      "category": "お知らせ",
-      "title": "名勝の松林を守る！薬剤の注入作業のお知らせ",
-      "official_title": "松への薬剤樹幹注入の実施について（志島ヶ原・唐子浜・大崎海岸）",
-      "summary": "「日本の渚百選」の松林を松枯れから守るため、志島ケ原・唐子浜・大崎海岸で薬剤の幹への注入作業を行います。安全性に配慮した薬剤ですが、作業中のボトルには触らないようご注意ください。",
-      "url": "https://www.city.imabari.ehime.jp/kankou/info/matsu/",
       "ai_rewritten": true
     }
   ]
