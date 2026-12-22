@@ -1,9 +1,27 @@
 {
-  "generated_at": "2026-12-22T07:11:24+09:00",
-  "last_success_at": "2026-12-22T07:11:24+09:00",
+  "generated_at": "2026-12-22T12:26:29+09:00",
+  "last_success_at": "2026-12-22T12:26:29+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-22",
+      "category": "補助金・支援",
+      "title": "防災用品の補助金の受付は終了しました",
+      "official_title": "避難生活快適性向上支援事業補助金の受付終了しました。",
+      "summary": "災害時の備えや避難生活を快適にするための防災用品の購入費補助について、受付を終了いたしました。たくさんのご申請ありがとうございました。",
+      "url": "https://www.city.imabari.ehime.jp/bousai/saigai-mochidashi-shien/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-22",
+      "category": "募集・イベント",
+      "title": "パネル展へのご参加ありがとうございました",
+      "official_title": "「いま×みらい　ひろば」今治SUMPパネル展を開催しました。",
+      "summary": "11月3日から22日まで市内7カ所で開催したパネル展には、多くの方にお越しいただき「くらしと移動」についての貴重なご意見をありがとうございました。いただいたご意見は今後の今治SUMPの検討にしっかりと活かしていきます。",
+      "url": "https://www.city.imabari.ehime.jp/tosisei/SUMP/imamirai-hiroba/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-21",
       "category": "お知らせ",
