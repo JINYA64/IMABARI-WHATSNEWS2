@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-22T12:26:29+09:00",
-  "last_success_at": "2026-12-22T12:26:29+09:00",
+  "generated_at": "2026-12-22T19:39:40+09:00",
+  "last_success_at": "2026-12-22T19:39:40+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-22",
+      "category": "お知らせ",
+      "title": "マイナポータル緊急メンテ：オンライン申請が停止中",
+      "official_title": "マイナポータル（サービス検索・電子申請機能）の緊急メンテナンスについて",
+      "summary": "現在、マイナポータルの緊急メンテナンスのため、サービス検索や電子申請が利用できません。マイナンバーカードを利用した転出届（特例転出）のオンライン申請もできない状態となっていますのでご注意ください。",
+      "url": "https://www.city.imabari.ehime.jp/siminka/info/002/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-22",
       "category": "補助金・支援",
@@ -11,6 +20,15 @@
       "official_title": "避難生活快適性向上支援事業補助金の受付終了しました。",
       "summary": "災害時の備えや避難生活を快適にするための防災用品の購入費補助について、受付を終了いたしました。たくさんのご申請ありがとうございました。",
       "url": "https://www.city.imabari.ehime.jp/bousai/saigai-mochidashi-shien/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-22",
+      "category": "お知らせ",
+      "title": "年末年始も相談できます「孤独・孤立相談ダイヤル」",
+      "official_title": "年末年始期間「孤独・孤立相談ダイヤル　♯9999」の実施について（12月25日〜1月4日）",
+      "summary": "誰にも言えない悩みやつらさを抱えていませんか？12月25日から1月4日まで、24時間いつでも無料で相談できる専用ダイヤル「#9999」が開設されます。どうぞ一人で悩まず気軽にお電話ください。",
+      "url": "https://www.city.imabari.ehime.jp/fukusis/info/soudan.html",
       "ai_rewritten": true
     },
     {
