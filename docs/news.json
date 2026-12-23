@@ -1,9 +1,45 @@
 {
-  "generated_at": "2026-12-23T05:29:42+09:00",
-  "last_success_at": "2026-12-23T05:29:42+09:00",
+  "generated_at": "2026-12-23T11:44:38+09:00",
+  "last_success_at": "2026-12-23T11:44:38+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-23",
+      "category": "お知らせ",
+      "title": "広報いまばり1月号公開！映画の特集も",
+      "official_title": "広報いまばり（1月号）を掲載しました。",
+      "summary": "広報いまばり2027年1月号をホームページに掲載しました。今治が舞台の映画『汝、星のごとく』の聖地巡礼や特別写真展のページもご覧いただけます。",
+      "url": "https://www.city.imabari.ehime.jp/kouhou/koho/202701/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-23",
+      "category": "お知らせ",
+      "title": "今治市の市有財産の売却（公売）を行います",
+      "official_title": "令和8年度第5回 市有財産の公売のお知らせ",
+      "summary": "令和9年2月16日（火）午前10時から、市役所で市有財産の公売を実施します。参加を希望する方は、令和9年1月4日（月）から1月29日（金）までの平日にお申し込みください。",
+      "url": "https://www.city.imabari.ehime.jp/soumuk/bukken/koubai/R8-05/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-23",
+      "category": "募集・イベント",
+      "title": "【1月30日】パパとお子さん向け！はじめてのお料理講座",
+      "official_title": "【参加者募集】男女共同参画講座「家事参画講座　～パパと学ぼう！お料理のきほん～」（1月30日開催）",
+      "summary": "パパとお子さんで一緒に料理の基本を学び、作った料理を会場で楽しく試食しませんか？参加を希望される方は、ぜひお気軽にお申し込みください。",
+      "url": "https://www.city.imabari.ehime.jp/jinken/danjyo/kouza/R8/002/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-23",
+      "category": "お知らせ",
+      "title": "令和8年度の学校統合準備会のページを開設",
+      "official_title": "「統合準備会について（令和8年度）」のページを開設しました。",
+      "summary": "保護者や地域の方々が、新しい学校の校名や制服、通学方法などを話し合う「統合準備会」のページを開設しました。子どもたちのより良い教育環境づくりに向けた協議の様子や今後の情報をお知らせします。",
+      "url": "https://www.city.imabari.ehime.jp/kyouikut/tekisei02/togo-junbikai/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-22",
       "category": "お知らせ",
