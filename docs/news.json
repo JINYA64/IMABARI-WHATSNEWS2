@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T11:44:38+09:00",
-  "last_success_at": "2026-12-23T11:44:38+09:00",
+  "generated_at": "2026-12-23T19:41:18+09:00",
+  "last_success_at": "2026-12-23T19:41:18+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -20,6 +20,24 @@
       "official_title": "令和8年度第5回 市有財産の公売のお知らせ",
       "summary": "令和9年2月16日（火）午前10時から、市役所で市有財産の公売を実施します。参加を希望する方は、令和9年1月4日（月）から1月29日（金）までの平日にお申し込みください。",
       "url": "https://www.city.imabari.ehime.jp/soumuk/bukken/koubai/R8-05/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-23",
+      "category": "お知らせ",
+      "title": "今治市ネウボラ拠点施設の契約内容を公表します",
+      "official_title": "今治市ネウボラ拠点施設整備・運営事業　事業契約の内容について",
+      "summary": "「今治市ネウボラ拠点施設整備・運営事業」の事業契約の内容を公開しました。詳細はPDFファイルよりご覧いただけます。",
+      "url": "https://www.city.imabari.ehime.jp/neuseibi/shisetsu/seibi-unei/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-23",
+      "category": "募集・イベント",
+      "title": "外国籍の方ともスラスラ話せる！やさしい日本語講座",
+      "official_title": "【参加者募集】やさしい日本語講座（2月8日開催）",
+      "summary": "外国人住民とスムーズにコミュニケーションが取れる「やさしい日本語」のコツを学びませんか？開催日は2月8日です。ぜひお気軽にご参加ください！",
+      "url": "https://www.city.imabari.ehime.jp/siminsankaku/info/013/",
       "ai_rewritten": true
     },
     {
@@ -74,15 +92,6 @@
       "official_title": "「いま×みらい　ひろば」今治SUMPパネル展を開催しました。",
       "summary": "11月3日から22日まで市内7カ所で開催したパネル展には、多くの方にお越しいただき「くらしと移動」についての貴重なご意見をありがとうございました。いただいたご意見は今後の今治SUMPの検討にしっかりと活かしていきます。",
       "url": "https://www.city.imabari.ehime.jp/tosisei/SUMP/imamirai-hiroba/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-21",
-      "category": "お知らせ",
-      "title": "市内の小中学校の学級閉鎖情報",
-      "official_title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
-      "summary": "市内の小中学校でインフルエンザにより学級閉鎖や学年閉鎖となった学校の最新情報をお知らせします。お子さんの通う学校の状況や流行の目安としてご確認ください。",
-      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/",
       "ai_rewritten": true
     },
     {
