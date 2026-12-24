@@ -1,9 +1,27 @@
 {
-  "generated_at": "2026-12-24T05:07:07+09:00",
-  "last_success_at": "2026-12-24T05:07:07+09:00",
+  "generated_at": "2026-12-24T11:51:50+09:00",
+  "last_success_at": "2026-12-24T11:51:50+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-24",
+      "category": "お知らせ",
+      "title": "第2別館と玉川公園の設備工事に関するアンケート結果を公表",
+      "official_title": "（仮称）今治市庁舎第2別館及び⽟川総合公園運動場設備更新⼯事におけるサウンディング型市場調査（アンケート）の結果を公表します。",
+      "summary": "令和9年度の事業者募集に向け、市庁舎第2別館の空調や玉川総合公園運動場の空調・LED化の工事について実施した市場調査の結果を公表しました。いただいたご意見を参考に、今後の公募条件などを検討していきます。",
+      "url": "https://www.city.imabari.ehime.jp/soumuk/info/010/#kekka",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-24",
+      "category": "お知らせ",
+      "title": "図書館ホームページが使えなくなります（12月29日）",
+      "official_title": "今治市立図書館ホームページ停止のお知らせ（12月29日 9時～12時予定）",
+      "summary": "12月29日の午前9時から12時まで、システムメンテナンスのため今治市立図書館のホームページが利用できなくなります。ご不便をおかけしますが、開館時間や本についてのお問い合わせは各図書館へ直接お電話ください。",
+      "url": "https://www.city.imabari.ehime.jp/sgakusyuu/tosho/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-23",
       "category": "お知らせ",
