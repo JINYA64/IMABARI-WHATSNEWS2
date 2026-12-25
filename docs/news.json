@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-25T05:10:36+09:00",
-  "last_success_at": "2026-12-25T05:10:36+09:00",
+  "generated_at": "2026-12-25T11:42:14+09:00",
+  "last_success_at": "2026-12-25T11:42:14+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-25",
+      "category": "お知らせ",
+      "title": "大山祇神社周辺の初詣渋滞を避ける迂回路のご案内",
+      "official_title": "【大三島】お正月期間中の迂回路利用による渋滞緩和にご協力ください。",
+      "summary": "お正月期間中は大山祇神社周辺の混雑が予想されます。渋滞緩和のため、大三島支所の臨時駐車場や迂回路のご利用にご協力をお願いします。",
+      "url": "https://www.city.imabari.ehime.jp/shimanamis/info/omishima/",
+      "ai_rewritten": true
+    },
     {
       "date": "2026-12-24",
       "category": "お知らせ",
