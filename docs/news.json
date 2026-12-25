@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:42:14+09:00",
-  "last_success_at": "2026-12-25T11:42:14+09:00",
+  "generated_at": "2026-12-25T19:57:54+09:00",
+  "last_success_at": "2026-12-25T19:57:54+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -12,6 +12,24 @@
       "summary": "お正月期間中は大山祇神社周辺の混雑が予想されます。渋滞緩和のため、大三島支所の臨時駐車場や迂回路のご利用にご協力をお願いします。",
       "url": "https://www.city.imabari.ehime.jp/shimanamis/info/omishima/",
       "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-25",
+      "category": "お知らせ",
+      "title": "年末年始のごみ持ち込みは混雑に注意！",
+      "official_title": "【年末・年始】クリーンセンターなどへのごみの持ち込み",
+      "summary": "年末はクリーンセンターへの持ち込みで大変混雑し、12月21日（月曜日）以降は周辺の道路に渋滞が予想されます。今治市以外で出たごみは持ち込めませんのでご注意ください。",
+      "url": "https://www.city.imabari.ehime.jp/recycle/info/nenmatu/",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-25",
+      "category": "お知らせ",
+      "title": "年末・年始の市役所業務について（PDF 921KB）",
+      "official_title": "年末・年始の市役所業務について（PDF 921KB）",
+      "summary": "（PDF資料）詳細は今治市サイトのPDFをご確認ください。",
+      "url": "https://www.city.imabari.ehime.jp/kouhou/koho/202612/nenmatsunenshi.pdf",
+      "ai_rewritten": false
     },
     {
       "date": "2026-12-24",
