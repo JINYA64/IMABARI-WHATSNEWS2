@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T21:10:31+09:00",
-  "last_success_at": "2026-12-28T21:10:31+09:00",
+  "generated_at": "2026-12-29T05:15:59+09:00",
+  "last_success_at": "2026-12-29T05:15:59+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -146,42 +146,6 @@
       "official_title": "「統合準備会について（令和8年度）」のページを開設しました。",
       "summary": "保護者や地域の方々が、新しい学校の校名や制服、通学方法などを話し合う「統合準備会」のページを開設しました。子どもたちのより良い教育環境づくりに向けた協議の様子や今後の情報をお知らせします。",
       "url": "https://www.city.imabari.ehime.jp/kyouikut/tekisei02/togo-junbikai/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-22",
-      "category": "お知らせ",
-      "title": "マイナポータル緊急メンテ：オンライン申請が停止中",
-      "official_title": "マイナポータル（サービス検索・電子申請機能）の緊急メンテナンスについて",
-      "summary": "現在、マイナポータルの緊急メンテナンスのため、サービス検索や電子申請が利用できません。マイナンバーカードを利用した転出届（特例転出）のオンライン申請もできない状態となっていますのでご注意ください。",
-      "url": "https://www.city.imabari.ehime.jp/siminka/info/002/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-22",
-      "category": "補助金・支援",
-      "title": "防災用品の補助金の受付は終了しました",
-      "official_title": "避難生活快適性向上支援事業補助金の受付終了しました。",
-      "summary": "災害時の備えや避難生活を快適にするための防災用品の購入費補助について、受付を終了いたしました。たくさんのご申請ありがとうございました。",
-      "url": "https://www.city.imabari.ehime.jp/bousai/saigai-mochidashi-shien/",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-22",
-      "category": "お知らせ",
-      "title": "年末年始も相談できます「孤独・孤立相談ダイヤル」",
-      "official_title": "年末年始期間「孤独・孤立相談ダイヤル　♯9999」の実施について（12月25日〜1月4日）",
-      "summary": "誰にも言えない悩みやつらさを抱えていませんか？12月25日から1月4日まで、24時間いつでも無料で相談できる専用ダイヤル「#9999」が開設されます。どうぞ一人で悩まず気軽にお電話ください。",
-      "url": "https://www.city.imabari.ehime.jp/fukusis/info/soudan.html",
-      "ai_rewritten": true
-    },
-    {
-      "date": "2026-12-22",
-      "category": "募集・イベント",
-      "title": "パネル展へのご参加ありがとうございました",
-      "official_title": "「いま×みらい　ひろば」今治SUMPパネル展を開催しました。",
-      "summary": "11月3日から22日まで市内7カ所で開催したパネル展には、多くの方にお越しいただき「くらしと移動」についての貴重なご意見をありがとうございました。いただいたご意見は今後の今治SUMPの検討にしっかりと活かしていきます。",
-      "url": "https://www.city.imabari.ehime.jp/tosisei/SUMP/imamirai-hiroba/",
       "ai_rewritten": true
     }
   ]
