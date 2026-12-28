@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T11:17:30+09:00",
-  "last_success_at": "2026-12-28T11:17:30+09:00",
+  "generated_at": "2026-12-28T21:10:31+09:00",
+  "last_success_at": "2026-12-28T21:10:31+09:00",
   "fetch_status": "ok",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
@@ -29,6 +29,15 @@
       "official_title": "防健ウォークは、定員に達したため申し込みを終了しました。（2026年1月30日開催）",
       "summary": "2026年1月30日開催の「防健ウォーク（今治港〜アシックス里山スタジアム・約7.5km）」は、定員（先着50名）に達したため申し込みを終了しました。",
       "url": "https://www.city.imabari.ehime.jp/event/?a=708",
+      "ai_rewritten": true
+    },
+    {
+      "date": "2026-12-28",
+      "category": "お知らせ",
+      "title": "1月の教育委員会を傍聴してみませんか",
+      "official_title": "1月の定例教育委員会について",
+      "summary": "1月に開催される今治市教育委員会の会議を傍聴できます。内容によって非公開となる場合があるため、詳しくは教育大綱推進課にお問い合わせください。",
+      "url": "https://www.city.imabari.ehime.jp/kyouikut/osirase.html#teireikai",
       "ai_rewritten": true
     },
     {
